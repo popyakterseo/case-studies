@@ -1,10 +1,10 @@
 # Case Study: Google Ads Optimization for a Custom Home Builder
 
-**Industry:** Custom homes, major renovations and home additions
-**Location:** Fraser Valley, British Columbia, Canada (Langley and Abbotsford)
-**My role:** Google Ads and landing page specialist (audit, optimization, landing pages, tracking)
-**Date of work:** December 2026
-**Status:** Optimization live, results being measured
+**Industry:** Custom homes, major renovations and home additions  
+**Location:** Fraser Valley, British Columbia, Canada (Langley and Abbotsford)  
+**My role:** Google Ads and landing page specialist (audit, optimization, landing pages, tracking)  
+**Date of work:** December 2026  
+**Status:** Optimization live, results being measured  
 
 ---
 

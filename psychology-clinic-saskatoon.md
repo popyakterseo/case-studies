@@ -1,10 +1,10 @@
 # Case Study: Psychology Clinic in Saskatoon
 
-**Industry:** Psychological assessments and therapy
-**Location:** Saskatoon, Saskatchewan, Canada
-**My role:** SEO Manager (strategy, content, page work, reporting)
-**Data period:** Last 3 months to 20 December 2026, compared with the 3 months before
-**Data sources:** Google Search Console, Semrush (Google Canada)
+**Industry:** Psychological assessments and therapy  
+**Location:** Saskatoon, Saskatchewan, Canada  
+**My role:** SEO Manager (strategy, content, page work, reporting)  
+**Data period:** Last 3 months to 20 December 2026, compared with the 3 months before  
+**Data sources:** Google Search Console, Semrush (Google Canada)  
 
 ---
 
